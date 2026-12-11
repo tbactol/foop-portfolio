@@ -10,7 +10,7 @@
 
 ## About Me
 
-Hi! I'm **[Tricia Vennice G. Bactol]**. I'm a student in Ateneo de Davao Senior High School, pursuing Pre-Computer Studies as my pathway. I hope to take Computer engineering in College with what I learn from each and everyday.
+Hi! I'm **Tricia Vennice G. Bactol**. I'm a student in Ateneo de Davao Senior High School, pursuing Pre-Computer Studies as my pathway. I hope to take Computer Engineering in college, building on everything I learn each and every day.
 
 ---
 
@@ -38,14 +38,15 @@ Hi! I'm **[Tricia Vennice G. Bactol]**. I'm a student in Ateneo de Davao Senior 
 ## My Journey in Pre-CS
 
 ### Before and after
-Before this strand, I thought programming was interesting, yet deeply intimidating. I assumed coding meant having a mental breakdown with binary numbers, memorizing endless variables across different languages, and constantly worrying that a single minor mistake would cause an error.
-Now, programming for me is still a learning process where I am figuring out how to identify different pieces of code, though I have already learned so much over the past few months. Most importantly, I can truly see how programming is a creative tool capable of bringing almost anything a human can imagine to life.
+Before joining this strand, I thought programming was interesting yet deeply intimidating. I assumed coding meant having a mental breakdown over binary numbers, memorizing endless variables across different languages, and constantly worrying that a single minor mistake would cause an error.
+
+Now, programming is still a learning process for me—I am still figuring out how to identify different pieces of code, though I have already learned so much over the past few months. Most importantly, I can truly see how programming is a creative tool capable of bringing almost anything a human can imagine to life.
 
 ### The program I'm proudest of
-The program I'm proudest of is School Coop Item for Topic 4: Classes and Objects. The description provided was clear and concise, making it easier for me to understand. It was also fun finding out in how to create a new file in VPL. 
+The program I'm proudest of is School Coop Item for Topic 4: Classes and Objects. The description provided was clear and concise, making it much easier for me to understand. It was also fun figuring out how to create a new file in VPL.
 
 ### The program that almost made me give up
-The program that almost made me give up was the last Topic: School Coop Item (Inheritance). I had much more trouble in making this program. Having to handle three file and finding out each issues was a hassle. Every minor mistake meant reading the program all over again.
+The program that almost made me give up was the final topic: School Coop Item (Inheritance). I had much more trouble building this program. Having to manage three files and track down each issue was a hassle, and every minor mistake meant reading through the entire program all over again.
 
 ---
 
@@ -57,34 +58,31 @@ The program that almost made me give up was the last Topic: School Coop Item (In
 - **My best program here:** [Samal Day Trip Budget (Hard) - Bactol.java](<01-Java-BasicsSamal Day Trip Budget (Hard)/Bactol.java>)
 
 ### Topic 2: Control Structures
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](02-Control-Structures)
+- **What I learned:** I learned how to use If-Else, If-Elself-Else, and Switch with gave me an understnading of the otehr activities easier.
+- **What was hard, and what helped:** Looping Statements gave me a headache and the specific activity was E-wallet Program. I find it hard to understand when and how to differenciate for and while loop. 
+- **My best program here:** [E-Wallet Program - Bactol.java](<02-Control-Structures/Looping Statements (For, While, Do While)/E-Wallet Program/Bactol.java>)
 
 ### Topic 3: Methods and Arrays
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](03-Methods-and-Arrays)
+- **What I learned:** I learned how to declare arrays (like int[] grades = new int[5]) and apply conditional counters (passCount and failCount) to process and tally multiple data entries.
+- **What was hard, and what helped:** The "Grade Evaluator / Pass-Fail Counter" activity was tricky at first because I had to manage the loop limits based on user input (numGrades) alongside the fixed array size, and make sure the passing grade condition (>= 75) properly incremented the right counter. 
+- **My best program here:** [Grade Classificiation - Bactol.java](<03-Methods-and-Arrays/Grade Classificiation/Bactol.java>)
 
 ### Topic 4: Classes and Objects
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](04-Classes-and-Objects)
+- **What I learned:** I learned how to create custom classes with private attributes and write constructors which was difficult to learn.
+- **What was hard, and what helped:** What was hard, and what helped: The "Coop Item Inventory" activity was challenging because I had to split the program into two separate files and properly restrict direct access to variables and had to use private fields with getPrice() and setPrice() validation so negative prices wouldn't update. 
+- **My best program here:** [School Coop Item - CoopItem.java](<04-Classes-and-Objects/School Coop Item/CoopItem.java>)
 
 ### Topic 5: Inheritance
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](05-Inheritance)
+- **What I learned:** I learned how subclasses (Book and Uniform) inherit properties and methods from a parent superclass (CoopItem).
+- **What was hard, and what helped:** The "Coop Item Subclasses (Book & Uniform)" activity was difficult because I had to pass arguments up to the superclass constructor via super(name, price) while adding subclass-specific validation (like restricting Uniform sizes to "S", "M", "L", or "XL") and overriding showInfo() without losing the parent class's output. The Override made it much more confusing as I did not clearly know what it's purpose was.
+- **My best program here:** [School Coop Item (Inheritance - Book.java/CoopItem.java/Uniform.java](<05-Inheritance/School Coop Item (Inheritance)/Book.java/CoopItem.java/Uniform.java>)
 
 ---
 
 ## Final Reflection
 
 ### Did Pre-CS help me choose my college course?
-Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
-I wanted to pursue Pre - Engineering and architechture, yet I couldn't bear myself being in an environment where I feel judged for not being able to catch up lesson after lesson. I decided to switch from Pre-Computer Studies to build a bran new start for me. At first, I was scared to open myself in a new environment and feeling left behind from my previous pathway. I had to socialize with people I was not familiar with and lesson I had to learn from scratch. I had no prior knowledge of what Pre-Computer Studies was up to. But eventually, I felt seen. I was able to catch up with my grades, finding a safe spaces without our section, and filled with teachers who supported me throughout my last journey in Senior High School. I couldn't thank enough for letting myself away from my comfort zone to finding a new comfort from the people around me. Especially to Sir Kibs. Thank yousir for having patience and trusting us with our own decisions. I knew programming was for me as I truly wanted to know how to solve problems and take my time in learning each program. I will use my knowledge to help me guide myself in become a future Computer Engineer!
-
-> There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
+I originally wanted to pursue Pre-Engineering and Architecture, yet I couldn't bear being in an environment where I felt judged for not being able to catch up lesson after lesson. I decided to switch to Pre-Computer Studies to build a brand-new start for myself. At first, I was scared to open myself up in a new environment and worried about feeling left behind compared to my previous pathway. I had to socialize with people I was unfamiliar with and learn lessons from scratch, as I had no prior knowledge of what Pre-Computer Studies would be like. Eventually, however, I felt seen. I was able to catch up with my grades, find a safe space within our section, and be surrounded by teachers who supported me throughout my final journey in Senior High School. I cannot thank myself enough for stepping out of my comfort zone and finding a new sense of comfort in the people around me—especially Sir Kibs. Thank you, Sir, for your patience and for trusting us with our own decisions. I knew programming was for me because I truly wanted to learn how to solve problems and take my time understanding each program. I will use this knowledge to guide myself in becoming a future Computer Engineer!
 
 ### My advice to an incoming Grade 11 Pre-CS learner
-Go out of your comfort zone. As a shiftie myself, I was able to find what I truly wanted to become. Becoming Grade 12 Senior means the last step in choosing what is right for you. I let other expectations throw at me when I was Grade - 11. Letting others go inside your thoughts will only break you. Exploring various program and trusting yourself is much important than you think. I struggle a lot with identifying the problem and what code I should do. But, after countless times of exploring variables to knowing how to do if-else statements, I got a hang with knowing what to do. You have to be resilient and be independent in solving problems. Yet, you'll always have support within your section. Without good relationship with the people around you, you might not get to enjoy the fun of what programming is:).
+Step out of your comfort zone. As a shiftee myself, doing so helped me discover what I truly wanted to become. Becoming a Grade 12 senior represents the final step in choosing what is right for you. When I was in Grade 11, I let other people's expectations weigh me down. Letting others' opinions get inside your head will only break you. Exploring various programs and trusting yourself is much more important than you think. I struggled a lot with identifying problems and figuring out what code to write, but after countless hours of practicing—from declaring variables to mastering if-else statements—I finally got the hang of what to do. You have to be resilient and independent when solving problems, yet remember that you will always have support within your section. Without good relationships with the people around you, you might not get to experience the true fun of programming. :)
