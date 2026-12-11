@@ -74,8 +74,8 @@ The program that almost made me give up was the final topic: School Coop Item (I
 
 ### Topic 5: Inheritance
 - **What I learned:** I learned how subclasses (Book and Uniform) inherit properties and methods from a parent superclass (CoopItem).
-- **What was hard, and what helped:** The "Coop Item Subclasses (Book & Uniform)" activity was difficult because I had to pass arguments up to the superclass constructor via super(name, price) while adding subclass-specific validation (like restricting Uniform sizes to "S", "M", "L", or "XL") and overriding showInfo() without losing the parent class's output. The Override made it much more confusing as I did not clearly know what it's purpose was.
-- **My best program here:** [School Coop Item (Inheritance - Book.java/CoopItem.java/Uniform.java](<05-Inheritance/School Coop Item (Inheritance)/Book.java/CoopItem.java/Uniform.java>)
+- **What was hard, and what helped:** The "Coop Item Subclasses (Book & Uniform)" activity specifically the CoopItem file. The activity was difficult because I had to pass arguments up to the superclass constructor via super(name, price) while adding subclass-specific validation (like restricting Uniform sizes to "S", "M", "L", or "XL") and overriding showInfo() without losing the parent class's output. The Override made it much more confusing as I did not clearly know what it's purpose was.
+- **My best program here:** [School Coop Item (Inheritance - CoopItem.java](<05-Inheritance/School Coop Item (Inheritance)/CoopItem.java>)
 
 ---
 
